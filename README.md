@@ -16,3 +16,7 @@ A web-based Tic Tac Toe game built using HTML, CSS, and JavaScript.
 - HTML
 - CSS
 - JavaScript
+
+
+## Check my project live at 
+https://shraddha-1803.github.io/tic-tac-toe-game/
